@@ -1,0 +1,8 @@
+*
+!/.gitignore
+!/README.md
+!/pipeline.py
+!/test_pipeline.py
+!/.github/
+!/.github/workflows/
+!/.github/workflows/test.yml
